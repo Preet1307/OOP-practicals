@@ -18,11 +18,11 @@ public:
     }
 };
 //Comparator for sortByName
-bool sortByName(const Student &s1, const Student &s2){
+static bool sortByName(const Student &s1, const Student &s2){
     return s1.name<s2.name;
 }
 //Comparator for sortByMarks
-bool sortByMarks(const Student &s1, const Student &s2){
+static bool sortByMarks(const Student &s1, const Student &s2){
     return s1.marks<s2.marks;
 }
 
